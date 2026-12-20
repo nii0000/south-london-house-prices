@@ -24,6 +24,14 @@ python3 analyse.py
 
 This prints the borough table, writes `summary.csv`, and saves `charts/south_london_price_growth.png`.
 
+## Running the tests
+
+```bash
+python3 -m pytest
+```
+
+The tests use small sample files, so they don't need the full data download.
+
 ## Method
 
 - Yearly figures are the average of the monthly figures for each calendar year.
